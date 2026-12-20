@@ -1,0 +1,10 @@
+antibiotic,r_cutoff_mg_l_exclusive,clinical_scenario
+amoxicillin-clavulanic acid,8.0,Intravenous / infections other than uncomplicated UTI
+ampicillin,8.0,Intravenous / general indication
+cefepime,4.0,General indication
+ceftriaxone,2.0,Indications other than meningitis
+cephalexin,16.0,Uncomplicated urinary tract infection only
+ciprofloxacin,0.5,Indications other than meningitis
+gentamicin,2.0,Infections originating from urinary tract
+piperacillin-tazobactam,8.0,General indication
+trimethoprim-sulfamethoxazole,0.5,Enterobacterales except Serratia

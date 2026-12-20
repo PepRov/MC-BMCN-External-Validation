@@ -1,0 +1,10 @@
+antibiotic,n_tested,n_eligible,brier_change_deployment_minus_raw
+amoxicillin-clavulanic acid,216,216,-0.0107965892203633
+ampicillin,23,0,0.0
+cefepime,19,19,-0.0086377726039468
+ceftriaxone,3,3,-0.2319211221730442
+cephalexin,125,0,0.0
+ciprofloxacin,10,10,-0.0325205094723124
+gentamicin,44,44,-0.0437364023563168
+piperacillin-tazobactam,22,22,0.1143825073437817
+trimethoprim-sulfamethoxazole,4,4,0.0213335363807026
