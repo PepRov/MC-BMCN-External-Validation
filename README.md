@@ -82,7 +82,7 @@ Only manuscript-level aggregate summaries, pooled reliability bins and approved 
 
 Do not add the original `upload/` folder, private inputs, notebook outputs, or generated manifests to a public repository. `.gitignore` uses an explicit allowlist as a guardrail; it cannot prevent intentionally forced additions. Review `git status` and staged changes before every upload.
 
-This package is prepared for author review before public release. Confirm the software license and upstream data-sharing terms before redistributing any additional inputs. No third-party raw files or frozen upstream model archives are redistributed in this package. No license has been assumed on the author's behalf.
+The original research code is released under the MIT License. Third-party data and upstream model resources remain subject to their respective licensing and data-sharing terms. Confirm the software license and upstream data-sharing terms before redistributing any additional inputs. No third-party raw files or frozen upstream model archives are redistributed in this package. No license has been assumed on the author's behalf.
 
 ## Result checks
 
