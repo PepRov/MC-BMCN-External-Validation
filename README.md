@@ -1,4 +1,4 @@
-# External validation of genomic MIC prediction and Bayesian predictive uncertainty in Escherichia coli
+# External validation of genomic MIC predictions and Bayesian uncertainty estimates in Escherichia coli
 
 This repository package accompanies an external evaluation of the existing genomic MIC prediction framework MC (Model C) and its Bayesian extension BMC-N. It does not retrain MC, refit the Bayesian model, re-estimate the probability recalibration intercepts, or tune any method against Oxford outcomes.
 
